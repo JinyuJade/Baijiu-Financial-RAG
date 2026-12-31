@@ -1,0 +1,15 @@
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+data/pdf/
+data/extracted/
+data/generated/
+data/pilot/
+indexes/
+models/
+logs/
+evaluation/runs/
+*.part
